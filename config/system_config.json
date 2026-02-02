@@ -1,0 +1,24 @@
+{
+  "prompt_system": {
+    "mode": "universal",
+    "bias_detection_enabled": true,
+    "semantic_validation_enabled": true,
+    "universality_threshold": 0.75,
+    "fallback_to_legacy": true
+  },
+  "universal_prompts": {
+    "prompts_file": "config/prompts_v3_universal.json",
+    "semantic_categories": 9,
+    "bias_validation_enabled": true,
+    "cross_document_testing": true
+  },
+  "legacy_prompts": {
+    "prompts_file": "config/prompts.json",
+    "fallback_enabled": true
+  },
+  "validation": {
+    "run_bias_checks": true,
+    "export_validation_reports": true,
+    "validation_history_limit": 100
+  }
+}
