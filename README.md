@@ -53,6 +53,41 @@ A modern, enterprise-grade document processing system built with FastAPI and SAP
 
 ---
 
+## 📸 Screenshots
+
+### 🔐 Login Page
+![Login Page](demo/LOGIN_PAGE.png)
+*Secure authentication with role-based access control*
+
+### 👨‍💼 Admin Dashboard
+
+#### Document Configuration
+![Admin Dashboard - Document List](demo/ADMIN_DASHBOARD_1.png)
+*View and manage all configured document types*
+
+![Admin Dashboard - Field Configuration](demo/ADMIN_DASHBOARD_2.png)
+*AI-powered field extraction from sample documents*
+
+![Admin Dashboard - Enhanced Fields](demo/ADMIN_DASHBOARD_3.png)
+*Configure complex field structures with arrays and nested objects*
+
+![Admin Dashboard - Finalize Configuration](demo/ADMIN_DASHBOARD_4.png)
+*Review and finalize document configuration with sample JSON output*
+
+### 👤 End User Interface
+
+#### Document Processing
+![End User - Document Selection](demo/END_USER_1.png)
+*Select document type and upload files for processing*
+
+![End User - Processing Status](demo/END_USER_2.png)
+*Real-time processing status and extracted data preview*
+
+![End User - Processing History](demo/END_USER_3.png)
+*Complete history of all processed documents with results*
+
+---
+
 ## 🏗️ Architecture
 
 ### 📁 Project Structure
